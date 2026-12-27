@@ -65,11 +65,12 @@ standalone Python API also supports a zero-pass budget by returning a skipped re
 
 ### 1. Disagreement estimand
 
-For a fixed input $x$ and fixed trained parameters $\theta$, let $p_j(x)$ denote
-the class-probability vector from stochastic dropout pass $j$, and define
+For a fixed input $x$ and fixed trained parameters $\theta$, let
+$p_j(x)$ denote the class-probability vector from stochastic
+dropout pass $j$, and define
 
 $$
-Y_j(x)=\operatorname*{arg\,max}_{c} p_{j,c}(x).
+Y_j(x)=\arg\max_{c} p_{j,c}(x).
 $$
 
 Form non-overlapping pairs of stochastic predictions:
