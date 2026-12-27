@@ -1,0 +1,26 @@
+{
+  "mode": "FULL",
+  "seed": 812046,
+  "bootstrap_seed": 812047,
+  "n_boot": 20000,
+  "n_per_class": 50,
+  "repeats": 3,
+  "caps": [
+    64,
+    128,
+    256
+  ],
+  "frame_counts": {
+    "0": 337,
+    "1": 320,
+    "2": 285,
+    "3": 333,
+    "4": 361,
+    "5": 364
+  },
+  "panel_sha256": "9373306575849c224b35ab8e984885918c02931c578616b1967b3546066a89b9",
+  "host_inputs_sha256": "92b83362b2e2043429a2db563e45a9a1b608edbf2ffd71d5526610fa147c2808",
+  "host_reference_sha256": "090aaa2af93f97b7438f98f24bdf5360080e7f86b001bc1c32d76658249b1e70",
+  "energy_status": "conditional estimates only",
+  "expected_measurements": 10800
+}
