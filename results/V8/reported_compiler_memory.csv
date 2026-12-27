@@ -1,0 +1,3 @@
+resource,used_bytes,capacity_bytes,scope,utilization_pct
+Program flash,8482,32256,User-reported Arduino IDE FULL compilation,26.295882936507937
+Static/global SRAM,342,2048,User-reported compile output; peak stack not measured,16.69921875
