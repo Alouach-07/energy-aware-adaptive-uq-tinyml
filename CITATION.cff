@@ -1,0 +1,34 @@
+cff-version: "1.2.0"
+
+message: "If you use this research or its methodology, please cite the associated scientific work. The manuscript is currently in preparation."
+
+title: "Energy-Aware Adaptive Uncertainty Quantification for Resource-Constrained Edge Devices"
+
+type: software
+
+authors:
+  - family-names: "Alouach"
+    given-names: "Abdennour"
+    affiliation: "Cadi Ayyad University, Morocco"
+
+version: "1.0.0"
+
+license: MIT
+
+abstract: >-
+  An energy-aware adaptive uncertainty quantification
+  framework for resource-constrained edge devices,
+  combining sequential statistical estimation,
+  anytime-valid confidence sequences, adaptive
+  Monte Carlo Dropout, dynamic computational budgets,
+  and embedded hardware validation.
+
+keywords:
+  - Uncertainty Quantification
+  - TinyML
+  - Energy-Aware Computing
+  - Adaptive Inference
+  - Confidence Sequences
+  - Sequential Estimation
+  - Monte Carlo Dropout
+  - Edge Intelligence
