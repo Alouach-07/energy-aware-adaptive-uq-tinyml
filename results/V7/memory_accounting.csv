@@ -1,0 +1,5 @@
+model,bytes,kind
+V6 teacher FP32 parameters,98872,parameter storage
+V7 student FP32 parameters,14520,parameter storage
+V7 student INT8 weights and INT32 biases,3720,flash constants
+V7 confidence stop table,544,flash constants

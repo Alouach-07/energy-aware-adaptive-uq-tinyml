@@ -1,0 +1,7 @@
+domain,model,accuracy,n
+clean,teacher_float_deterministic,0.947,2000
+clean,student_float_deterministic,0.859,2000
+clean,student_int8_deterministic,0.859,2000
+corrupted,teacher_float_deterministic,0.9045,2000
+corrupted,student_float_deterministic,0.8225,2000
+corrupted,student_int8_deterministic,0.8195,2000
