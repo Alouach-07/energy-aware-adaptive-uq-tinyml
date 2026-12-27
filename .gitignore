@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+datasets/
+
+# Training recovery
+checkpoints/
+*_latest.pt
+
+# Temporary files
+logs/
+*.log
+*.tmp
+.env
+
+# Large archives
+*.zip
+*.tar.gz
+
+# Large per-input predictions
+predictions/
+
+# Operating system
+.DS_Store
+Thumbs.db
