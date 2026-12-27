@@ -99,19 +99,23 @@ dropout samples tend to predict the same label; that label need not be correct.
 
 ### 2. Anytime-valid beta-binomial confidence sequence
 
-Repeatedly inspecting an ordinary fixed-sample confidence interval does not,
-in general, preserve its nominal coverage. We use a beta-binomial mixture
-likelihood ratio. For a candidate Bernoulli mean $q$,
+Repeatedly inspecting an ordinary fixed-sample confidence
+interval does not, in general, preserve its nominal coverage.
+We use a beta-binomial mixture likelihood ratio.
+For a candidate Bernoulli mean $q$,
 
 $$
 M_n(q)=
-\frac{\mathrm{B}(S_n+\tfrac12,\,n-S_n+\tfrac12)}
-{\mathrm{B}(\tfrac12,\tfrac12)\,q^{S_n}(1-q)^{n-S_n}},
+\frac{
+ B(S_n+\frac{1}{2},n-S_n+\frac{1}{2})
+}{
+ B(\frac{1}{2},\frac{1}{2})q^{S_n}(1-q)^{n-S_n}
+}.
 $$
 
-where $\mathrm{B}$ is the beta function. This likelihood ratio integrates
-the alternative Bernoulli parameter against a $\operatorname{Beta}(\tfrac12,\tfrac12)$
-distribution.
+where $B$ is the beta function. This likelihood ratio
+integrates the alternative Bernoulli parameter against a
+$\mathrm{Beta}(\frac{1}{2},\frac{1}{2})$ distribution.
 
 For an interior true parameter, the nonnegative likelihood-ratio mixture is a
 martingale starting at one; at the boundary the corresponding process is a
@@ -177,22 +181,26 @@ for low first-block prediction margins and relaxes it otherwise.
 
 ### 4. Budget-aware computational cost
 
-Let $C_p$ denote the cost of the deterministic network prefix and $C_s$ the
-cost of one stochastic suffix. For available budget $B(x)$ in the same
-additive cost units, with a block-aligned global maximum,
+Let $C_p$ denote the cost of the deterministic network
+prefix and $C_s$ the cost of one stochastic suffix.
+For available budget $B(x)$ in the same additive cost
+units, with a block-aligned global maximum,
 
 $$
 T_{\max}(x)=
-\max\left\{0,\,
-\min\left(T_{\mathrm{global}},
-b\left\lfloor\frac{B(x)-C_p}{b C_s}\right\rfloor\right)
-\right\}.
+\max\{
+0,
+\min(
+T_{\mathrm{global}},
+b\lfloor\frac{B(x)-C_p}{bC_s}\rfloor
+)
+\}.
 $$
 
 The analytical cost of a completed positive-pass inference is
 
 $$
-C(x)=C_p+\tau(x)C_s.
+C(x,T)=C_p+TC_s.
 $$
 
 Relative savings are computed from aggregate or mean costs:
